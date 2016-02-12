@@ -16,3 +16,20 @@
 ## Implicit calls to `.toString()`
 
 > The second parameter is "The temperature in C is, " + cel. Now you may be thinking to yourself that this must surely be a violation of the strong typing I have been describing to you. After all you should not be able to add together a string and a double right? You are correct, however, all java objects have a method called tostring. The tostring method acts much like the Python method __str__() and is called automatically by the compiler whenever it makes sense to convert a Java object to a string.
+
+## Overloading constructors in Java
+
+> To solve the problem of adding an int and a Fraction in Java we will overload both the constructor and the add function. We will overload the constructor so that if it only receives a single int it will convert the int into a Fraction. We will also overload the add method so that if it receives an int as a parameter it first construct a Fraction from that integer and then add the two Fractions together. 
+
+Something like this:
+
+```java
+public Fraction(int num) {
+    this.numerator = num;
+    this.denominator = 1;
+}
+
+public Fraction add(int other) {
+    return add(new Fraction(other));
+}
+```
