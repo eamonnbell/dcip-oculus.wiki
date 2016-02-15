@@ -1,5 +1,3 @@
-Audio
-
 Really basic audio support was introduced in Processing 3. You can play wav files and do really basic synthesis. But this isn’t enough for 3D sound
 
 There’s a library for Processing that gets it to talk to SuperCollider which is a realtime sound synthesis engine which has a couple of libraries that 3D audio spatialization
