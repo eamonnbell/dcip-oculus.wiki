@@ -1,7 +1,7 @@
 ## Unity
 
-Not an option due to licensing
-Well supported by Oculus drift
+- Not an option due to licensing
+- Well supported by Oculus drift
 
 ## Unreal Engine 4
 
