@@ -1,45 +1,10 @@
-Survey of 3D data vis engines
-Unity
-
-Not an option due to licensing
-Well supported by Oculus drift
-
-Unreal Engine 4
-
-Popular and well-documented but not used that often for data visualization
-
-Processing
-
-Easy to use but not that fast. 3rd-party integration with Oculus Rift
-
-VTK
-
-Cross-platform, seems to be possible with Oculus rift.
-
-Mayavi2
-
-Project which provides a GUI and Python interface to VTK
-
-
-Processing 2 
-
-Oculus Rift code available
-
-Documentation is mostly for P2 rather than P3; probably better to stick with the older one
-
-http://mrfeinberg.com/peasycam/
-
-OCD we should probably leave for another time: allows greater control over user input and mouse/keyboard behavior. Peasycam is good for getting a quick sketch sort of ready to go.
-
 Interesting weirdness when you try to place text in 3D space; probably should use a library of some sort. e.g. vertext? http://www.ghost-hack.com/p5/vertext/
 
 Lynda.com tutorials only OK; gets you so far.
 
 Probably want to end up importing data as a TSV file rather than anything else that might be fancier
 
-Nice Processing.org tips here:
 
-https://amnonp5.wordpress.com/2012/01/28/25-life-saving-tips-for-processing/
 
 https://github.com/kougaku/OculusRiftP5
 
