@@ -4,6 +4,8 @@ https://github.com/processing/processing-android/wiki
 
 ## Cardboard and Processing
 
+Hope for low-cost visualization solution...
+
 ### Lots-of-code solution
 
 - Code: https://github.com/ajavamind/Processing-Cardboard
@@ -14,4 +16,3 @@ https://github.com/processing/processing-android/wiki
 - Code: http://www.scottlittle.org/2015/02/28/google-cardboard-on-processing-for-android/
 - Writeup: http://www.scottlittle.org/2015/02/28/google-cardboard-on-processing-for-android/
 
-Hope for low-cost visualization solution...
