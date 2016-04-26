@@ -55,6 +55,9 @@ I (will) have created minimal examples for each of methods in the minimal_exampl
 Prerequisites:
 - Processing 2 or higher
 
+Optional:
+- A library that will handle mouse events and map them to 3D camera actions (e.g. PeasyCam).
+
 ### Using Google Cardboard with Android
 
 Prerequisites:
