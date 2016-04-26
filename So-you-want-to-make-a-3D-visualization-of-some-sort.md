@@ -48,12 +48,18 @@ It can be used:
 
 Each of these display methods have a number of software/hardware prerequisites and limitations. When writing code for the different display methods, the greatest difference will be in the location of the `scene.display()` invocation in your code, which depends on the method you have chosen.
 
+I (will) have created minimal examples for each of methods in the minimal_examples/ subfolder of the current repository.
+
 ### Using a regular display
+
+Prerequisites:
+- Processing 2 or higher
+
 ### Using Google Cardboard with Android
 
 Prerequisites:
 
-- Processing 3
+- Processing 3 or higher
 - Processing for Android add-on
 - Android SDK (Processing for Android should download this automatically for you if it is not installed on your computer already)
 - Android Smartphone (> 4.0.0)
@@ -64,6 +70,9 @@ Prerequisites:
 
 Prerequisites:
 
-- Processing 2.1.1
+- Processing 2.1.1 only
 - Oculus Rift SDK 0.5 for your platform
+- Working Oculus Rift DK2
+
+Note that this set-up with the current codebase has only been tested on Mac OS X.
 
