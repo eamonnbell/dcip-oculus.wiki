@@ -22,6 +22,10 @@ The classes are:
 - Utility
     - `Palette`
 
+![](http://i.imgur.com/F1TpYci.png)
+
+Since the data binding feature works by adding a bunch of PrimitiveGroups to a scene, we could just generate those manually and skip out the whole right system on the diagram above.
+
 ## Interactions
 
 ### 3D drawing and animation 
