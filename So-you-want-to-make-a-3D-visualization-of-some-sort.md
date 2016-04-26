@@ -1,0 +1,2 @@
+I have written a number of Processing classes that should make the task a little bit easier. In particular, position and movement are taken care of. The system was originally conceived as a data visualization and sonification demo, so it includes code that populates a 3D scene according to the contents of a data file. However, that code is independent of the 3D scene management features, and can be left out without consequence.
+
