@@ -1,6 +1,27 @@
 I have written a number of Processing classes that should make the task a little bit easier. In particular, position and movement animations are taken care of. 
 
-The system was originally conceived as a data visualization and sonification demo, so it includes code that populates a 3D scene according to the contents of a data file (CSV). However, that code is independent of the 3D scene management features, and can be ommited without consequence.
+The system was originally conceived as a data visualization and sonification demo, so it includes code that populates a 3D scene according to the contents of a data file (CSV). However, that code is independent of the 3D scene management features, and can be omitted without consequence.
+
+The classes are:
+
+- 3D drawing and animation
+    - `Axis`
+    - `HUD`
+    - `PrimitiveGroup`
+    - `Primitive`
+    - `Scene`
+
+- Data visualization
+    - `DataBinding`
+    - `DataBindingSchema`
+    - `DataHandler`
+
+- Data sonification
+    - `VRListener`
+
+- Utility
+    - `Palette`
+
 
 Because the main class that represents a discrete entity in the virtual space thinly wraps basic Processing draw functions, the code can be used flexibly with a number of different other Processing tools.
 
