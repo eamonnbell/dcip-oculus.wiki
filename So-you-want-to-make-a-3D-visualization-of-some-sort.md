@@ -47,3 +47,23 @@ It can be used:
 3. To display the 3D scene on an Oculus Rift DK2 with full head-tracking
 
 Each of these display methods have a number of software/hardware prerequisites and limitations. When writing code for the different display methods, the greatest difference will be in the location of the `scene.display()` invocation in your code, which depends on the method you have chosen.
+
+### Using a regular display
+### Using Google Cardboard with Android
+
+Prerequisites:
+
+- Processing 3
+- Processing for Android add-on
+- Android SDK (Processing for Android should download this automatically for you if it is not installed on your computer already)
+- Android Smartphone (> 4.0.0)
+- The correct version of the SDK for your target platform: i.e. the version of Android you are currently running on the device you plan to use with Cardboard
+- Google Cardboard viewer of any kind
+
+### Using Oculus Rift DK2
+
+Prerequisites:
+
+- Processing 2.1.1
+- Oculus Rift SDK 0.5 for your platform
+
