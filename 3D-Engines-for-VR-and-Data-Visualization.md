@@ -27,3 +27,8 @@ Cross-platform, seems to be possible with Oculus rift.
 ## Mayavi2
 
 Project which provides a GUI and Python interface to VTK
+
+## Roll-your-own
+
+- http://rifty-business.blogspot.com/2014/03/testing-your-matrix-setup-with-oculus.html
+- http://blog.leapmotion.com/vr-essentials-need-build-scratch/
